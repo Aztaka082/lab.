@@ -1,0 +1,9 @@
+gpg: создан каталог '/home/kotikova/.gnupg/openpgp-revocs.d'
+gpg: сертификат отзыва записан в '/home/kotikova/.gnupg/openpgp-revocs.d/EACF8171531E17065178595D65BC277C99653658.rev'.
+открытый и секретный ключи созданы и подписаны.
+
+pub   rsa2048 2026-04-01 [SC] [годен до: 2026-05-01]
+      EACF8171531E17065178595D65BC277C99653658
+uid                      Alexander <sanekzhelninskiy@mail.ru>
+sub   rsa2048 2026-04-01 [E] [годен до: 2026-05-01]
+
